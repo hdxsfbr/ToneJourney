@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug ToneJourney Standalone",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/ToneJourney_artefacts/Debug/Standalone/ToneJourney Demo.app/Contents/MacOS/ToneJourney Demo",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb"
+    }
+  ]
+}
